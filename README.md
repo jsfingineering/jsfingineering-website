@@ -1,37 +1,25 @@
-# JS FINGINEERING™ — Website Version 2.0
+# JS FINGINEERING™ Website — Version 9
 
-High-tech, responsive static website package prepared for GitHub Pages / static hosting.
+## Updates
+- Converted the Eight-Stage Approach into a bulleted list.
+- Replaced expanded Artificial Intelligence wording with the compact `AI` symbol in icon-only visual slots.
+- Rebuilt the Renowned Organisations Served cards to show each organisation name once, with abbreviations in brackets where appropriate.
+- Used logo images cropped directly from the supplied clientele reference image for Godavari Commodities Limited, West Bengal State Electricity Distribution Company Limited, Balmer Lawrie & Co. Ltd., Sunrise Commodities, NTPC Limited, Bank of Baroda, Visakhapatnam Port Logistics Park Limited and Sendoz Commercials Private Limited.
+- Excluded State Bank of India, as requested.
+- Retained the other previously finalised organisations as text-only identity cards where no logo was present in the supplied image.
+- Added a Professional Responsibility panel with the relevant domain declaration at the bottom of each of the eight main service pages. No separate declaration page has been created.
 
-## Features
-- Responsive single-page corporate home experience
-- Specialist capability pages
-- Official JS FINGINEERING™ logo and Key People artwork
-- Dark navy / gold / teal technology aesthetic aligned with the supplied logo
-- Scroll reveal animation, animated background grid, cursor glow and floating logo treatment
-- Mobile navigation
-- SEO title and description
-- Click-to-email, phone and WhatsApp links
-- No build system required
+## Logo Notes
+The eight raster logos above were cropped from the user-supplied reference image. Their quality and appearance are therefore limited to that source image. Other organisations are shown as text-only cards rather than using unverified logos.
 
-## GitHub Pages
-1. Create a GitHub repository.
-2. Upload all files and folders from this directory, preserving the `assets/` and `pages/` folders.
-3. In GitHub: **Settings → Pages → Deploy from a branch → main → / (root)**.
-4. Open the generated GitHub Pages URL.
-5. For the custom domain, configure GitHub Pages with `www.jsfingineering.com` and set the DNS records at the domain provider as instructed by GitHub.
+## Deployment
+This repository contains the Version 9 website files. Publishing and custom-domain settings are managed separately from this package.
 
-## Files
-- `index.html` — main website
-- `styles.css` — visual system and animations
-- `script.js` — interaction and reveal effects
-- `assets/jsf-logo.png` — supplied official logo with TM
-- `assets/key-people.png` — supplied Key People artwork
-- `pages/` — specialist capability pages
+- Added the four newly supplied clientele logo images: Bank of India, Coal India Limited, Punjab National Bank (PNB), and NTPC Mining Limited (NML). These images are used as supplied, without substituting third-party logo artwork.
 
-## Contact
-Primary corporate: official@jsfingineering.com
-CEO / Founder: ceo@jsfingineering.com
-CFO / Co-Founder: cfo@jsfingineering.com
-Careers: careers@jsfingineering.com
-Phone: 033-3567-1789
-Mobile / WhatsApp: 077185-56512
+## Version 9 Updates
+- Added a dedicated `pages/our-journey.html` page under the Corporate Profile area.
+- Added a highlighted, featured Our Journey tile to the Corporate Profile dashboard on all four corporate profile pages.
+- Updated the main navigation to provide an Our Journey shortcut.
+- Presented Journeyscape – Tour & Travel as a distinctive sub-brand of JS FINGINEERING™ using a gold-accented sub-brand ribbon on its page and a smaller sub-brand label on its homepage service tile.
+- Retained the Journeyscape tagline: “Explore More. Experience Better.”
