@@ -16,7 +16,7 @@ The eight raster logos above were cropped from the user-supplied reference image
 This repository contains the Version 9 website files. Publishing and custom-domain settings are managed separately from this package.
 
 ## Enquiry Form
-The contact form posts submissions and optional attachments to FormSubmit for delivery to `official@jsfingineering.com`. The recipient must confirm the first activation email from FormSubmit before delivery is enabled. FormSubmit documents a combined attachment limit of 10 MB and a 30-day retention period for submission records.
+The contact form posts submissions and optional attachments to FormSubmit for delivery to `official@jsfingineering.com`. The recipient must confirm the first activation email from FormSubmit before delivery is enabled. The combined attachment limit is 10 MB.
 
 - Added the four newly supplied clientele logo images: Bank of India, Coal India Limited, Punjab National Bank (PNB), and NTPC Mining Limited (NML). These images are used as supplied, without substituting third-party logo artwork.
 
