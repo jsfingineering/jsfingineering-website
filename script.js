@@ -6,6 +6,20 @@ document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
 const orb=document.querySelector('.orb');
 if(orb){window.addEventListener('pointermove',e=>{orb.style.left=e.clientX+'px';orb.style.top=e.clientY+'px'})}
 document.querySelectorAll('[data-year]').forEach(el=>el.textContent=new Date().getFullYear());
+// Guard FormSubmit's attachment size limit before posting the enquiry.
+const enquiryForm=document.querySelector('#enquiry-form');
+if(enquiryForm){
+ const upload=enquiryForm.querySelector('input[type="file"]');
+ const formStatus=enquiryForm.querySelector('#form-status');
+ enquiryForm.addEventListener('submit',event=>{
+  const total=upload?Array.from(upload.files).reduce((sum,file)=>sum+file.size,0):0;
+  if(total>10*1024*1024){
+   event.preventDefault();
+   if(formStatus){formStatus.textContent='The attachment must be 10 MB or smaller. Please choose a smaller file and submit again.';formStatus.setAttribute('role','alert');}
+   upload.focus();
+  }
+ });
+}
 
 // Consistent Previous / Next navigation across the complete website.
 (()=>{
