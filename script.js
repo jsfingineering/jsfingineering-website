@@ -36,7 +36,7 @@ document.querySelectorAll('[data-year]').forEach(el=>el.textContent=new Date().g
  const inPages=location.pathname.includes('/pages/');
  const key=(inPages?'pages/':'')+current;
  let i=pages.findIndex(x=>x[0]===key);
- if(i<0) i=0;
+ if(i<0) return;
  const wrap=document.createElement('nav');wrap.className='page-step-nav container';wrap.setAttribute('aria-label','Page navigation');
  const prev=pages[(i-1+pages.length)%pages.length],next=pages[(i+1)%pages.length];
  const prefix=inPages?'../':'';
