@@ -197,3 +197,5 @@ main ul:not(.navlinks)>li::marker{content:""}
   .subbrand-ribbon{font-size:.62rem;letter-spacing:.07em;padding:8px 12px}
   .dashboard-tile.journey-highlight:before{font-size:.5rem}
 }
+
+.timeline-copy p+p{margin-top:12px}
