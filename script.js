@@ -21,13 +21,14 @@ if(enquiryForm){
  });
 }
 
-// Consistent Previous / Next navigation across the complete website.
+// Add visible Back and Next buttons throughout the website.
 (()=>{
  const pages=[
   ['index.html','Home'],
   ['pages/goals-values.html','Our Goals & Values'],
   ['pages/working-policy.html','Project Management & Working Policy'],
   ['pages/why-choose-js-fingineering.html','Why Choose Us?'],
+  ['pages/our-journey.html','Our Journey'],
   ['pages/clientele.html','Our Clientele'],
   ['pages/financial.html','Financial Services'],
   ['pages/engineering.html','Engineering Services'],
@@ -46,17 +47,21 @@ if(enquiryForm){
   ['pages/careers.html','Careers'],
   ['pages/contact.html','Contact Us']
  ];
- const current=location.pathname.split('/').pop()||'index.html';
- const inPages=location.pathname.includes('/pages/');
- const key=(inPages?'pages/':'')+current;
- let i=pages.findIndex(x=>x[0]===key);
- if(i<0) return;
- const wrap=document.createElement('nav');wrap.className='page-step-nav container';wrap.setAttribute('aria-label','Page navigation');
- const prev=pages[(i-1+pages.length)%pages.length],next=pages[(i+1)%pages.length];
- const prefix=inPages?'../':'';
- const prevHref=inPages?prev[0].replace('pages/',''):prev[0];
- const nextHref=inPages?next[0].replace('pages/',''):next[0];
- wrap.innerHTML='<a href="'+prevHref+'">← Back <span>'+prev[1]+'</span></a><a href="'+nextHref+'">Next <span>'+next[1]+'</span> →</a>';
+ const segments=location.pathname.split('/').filter(Boolean);
+ const inPages=segments.includes('pages');
+ let route=segments.length?segments[segments.length-1]:'index.html';
+ if(!route.toLowerCase().endsWith('.html')) route+='.html';
+ const key=(inPages?'pages/':'')+route;
+ const confirmation=key==='pages/enquiry-received.html';
+ const index=pages.findIndex(page=>page[0]===key);
+ if(index<0&&!confirmation) return;
+ const prev=confirmation?pages[pages.length-1]:pages[(index-1+pages.length)%pages.length];
+ const next=confirmation?pages[0]:pages[(index+1)%pages.length];
+ const href=page=>inPages?page[0].replace(/^pages\//,''):page[0];
+ const wrap=document.createElement('nav');
+ wrap.className='page-step-nav container';
+ wrap.setAttribute('aria-label','Page navigation');
+ wrap.innerHTML='<a href="'+href(prev)+'" aria-label="Back to '+prev[1]+'">← Back <span>'+prev[1]+'</span></a><a href="'+href(next)+'" aria-label="Next: '+next[1]+'">Next <span>'+next[1]+'</span> →</a>';
  const footer=document.querySelector('footer');
  if(footer) footer.parentNode.insertBefore(wrap,footer); else document.body.appendChild(wrap);
 })();
