@@ -189,6 +189,8 @@ main ul:not(.navlinks)>li::marker{content:""}
 }
 .dashboard-tile.journey-highlight .dashboard-symbol{color:var(--gold,#C8A45D)}
 .dashboard-tile.journey-highlight h3{color:var(--gold,#C8A45D)}
+.service-grid li.valuation-highlight{border-color:rgba(244,207,115,.88);background:linear-gradient(120deg,rgba(215,168,75,.24),rgba(215,168,75,.08));color:var(--gold2);font-weight:800;box-shadow:inset 3px 0 0 var(--gold2),0 0 18px rgba(215,168,75,.12)}
+.service-grid li.valuation-highlight:before{content:"★";color:var(--gold2);font-size:.7rem}
 .subbrand-ribbon{
   display:inline-flex;align-items:center;gap:10px;margin:14px 0 8px;
   padding:10px 16px;border:1px solid rgba(200,164,93,.75);
