@@ -1,0 +1,78 @@
+.financial-services-page{position:relative;isolation:isolate;background-color:#071018}
+.financial-services-page:before{position:fixed;inset:-2vh -2vw;z-index:-1;pointer-events:none;content:"";background-image:linear-gradient(rgba(7,16,24,.72),rgba(7,16,24,.84)),url("financial-services-backdrop.png");background-position:center top;background-repeat:no-repeat;background-size:cover;transform-origin:center top;animation:fs-background-drift 30s ease-in-out infinite alternate;will-change:transform}
+.fs-preview-hero{background-image:radial-gradient(circle at 78% 18%,rgba(0,198,215,.16),transparent 25%),radial-gradient(circle at 13% 75%,rgba(215,168,75,.16),transparent 30%),linear-gradient(140deg,rgba(7,16,24,.78),rgba(13,29,42,.84))}
+.fs-preview-hero h1{max-width:800px}
+.fs-title-gold{color:var(--gold2)}
+.fs-preview-hero p{max-width:780px}
+.fs-preview-section{padding-top:70px}
+.fs-hero-actions{display:flex;flex-wrap:wrap;gap:10px}
+.fs-hero-actions .kp-artwork-link{margin-top:18px}
+.fs-download-link{border-color:rgba(0,198,215,.58);color:#b9f7fb}
+.fs-service-block{margin-top:8px}
+.fs-additional-block{margin-top:42px}
+.fs-section-title{display:flex;align-items:center;gap:13px;margin:0 0 17px}
+.fs-section-index{flex:0 0 auto;padding:6px 10px;border:1px solid rgba(255,202,71,.66);border-radius:999px;background:rgba(215,168,75,.11);color:#ffe08c;font-size:10px;font-weight:900;letter-spacing:.08em}
+.fs-section-title h2{flex:0 0 auto;margin:0;color:#f2f6f8;font:800 clamp(22px,3vw,30px)/1.12 Manrope,sans-serif}
+.fs-section-rule{height:1px;flex:1 1 auto;background:linear-gradient(90deg,rgba(215,168,75,.75),rgba(0,198,215,.3),transparent)}
+.fs-area-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.fs-area-card{position:relative;display:grid;grid-template-columns:126px minmax(0,1fr);grid-template-rows:auto auto 1fr auto;column-gap:15px;min-height:200px;overflow:hidden;padding:16px;border:1px solid rgba(255,255,255,.13);border-radius:20px;background:linear-gradient(145deg,rgba(13,29,42,.86),rgba(7,16,24,.9));box-shadow:0 16px 42px rgba(0,0,0,.24);transition:transform .22s ease,border-color .22s ease,background .22s ease}
+.fs-area-card:before{position:absolute;top:0;left:0;width:100%;height:4px;background:linear-gradient(90deg,var(--gold),var(--teal));content:""}
+.fs-area-card:hover{transform:translateY(-4px);border-color:rgba(244,207,115,.8);background:linear-gradient(145deg,rgba(19,41,56,.96),rgba(7,16,24,.94))}
+.fs-area-image{position:relative;display:block;grid-column:1;grid-row:1/5;width:126px;height:158px;align-self:center;overflow:hidden;border:1px solid rgba(244,207,115,.4);border-radius:14px;background-image:url("financial-service-tiles.png");background-repeat:no-repeat;background-size:400% 200%;box-shadow:0 9px 20px rgba(0,0,0,.32);transition:transform .3s ease,filter .3s ease}
+.fs-area-image:after{position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,198,215,.12),transparent 48%,rgba(215,168,75,.18));content:"";opacity:.45;transition:opacity .3s ease}
+.fs-area-card:hover .fs-area-image{transform:scale(1.035);filter:saturate(1.12)}
+.fs-area-card:hover .fs-area-image:after{opacity:.95}
+.fs-art-01{background-position:0 0}
+.fs-art-02{background-position:33.333% 0}
+.fs-art-03{background-position:66.666% 0}
+.fs-art-04{background-position:100% 0}
+.fs-art-05{background-position:0 100%}
+.fs-art-06{background-position:33.333% 100%}
+.fs-art-07{background-position:66.666% 100%}
+.fs-art-08{background-position:100% 100%}
+.fs-area-top{grid-column:2;grid-row:1;display:flex;align-items:center;justify-content:space-between;margin:1px 0 6px}
+.fs-area-card:focus-visible,.fs-back-link:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+.fs-area-top{display:flex;align-items:center;justify-content:space-between;margin:3px 0 15px}
+.fs-area-number{display:inline-grid;min-width:42px;height:31px;place-items:center;border:1px solid rgba(255,202,71,.66);border-radius:999px;background:linear-gradient(135deg,rgba(215,168,75,.2),rgba(0,198,215,.08));color:#ffe08c;font-size:12px;font-weight:900;letter-spacing:.04em}
+.fs-area-icon{display:grid;width:40px;height:40px;place-items:center;border:1px solid rgba(0,198,215,.32);border-radius:13px;background:rgba(0,198,215,.07);color:var(--gold2);font-size:22px;font-weight:900}
+.fs-area-card h3{grid-column:2;grid-row:2;margin:0 0 8px;color:#f1f6f8;font:700 16px/1.25 Manrope,sans-serif}
+.fs-area-card p{grid-column:2;grid-row:3;margin:0 0 10px;color:var(--muted);font-size:12px;line-height:1.5}
+.fs-area-action{grid-column:2;grid-row:4;display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:9px;border-top:1px solid rgba(255,255,255,.08);color:var(--gold2);font-size:11px;font-weight:800;letter-spacing:.025em}
+.fs-area-card-featured{border-color:rgba(244,207,115,.78);background:linear-gradient(145deg,rgba(215,168,75,.17),rgba(13,29,42,.88) 55%,rgba(7,16,24,.92));box-shadow:0 0 0 3px rgba(215,168,75,.07),0 16px 42px rgba(0,0,0,.28)}
+.fs-area-featured-label{position:absolute;top:11px;right:12px;padding:4px 8px;border:1px solid rgba(255,202,71,.55);border-radius:999px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#071018;font-size:8px;font-weight:900;letter-spacing:.07em;text-transform:uppercase}
+.fs-area-card-featured .fs-area-top{margin-top:17px}
+.fs-additional-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fs-additional-card{grid-template-columns:145px minmax(0,1fr);grid-template-rows:1fr;min-height:250px}
+.fs-additional-card>.fs-area-image{grid-column:1;grid-row:1;width:145px;height:auto;min-height:205px;align-self:stretch}
+.fs-additional-copy{display:flex;grid-column:2;grid-row:1;min-width:0;flex-direction:column}
+.fs-additional-card .fs-area-top{margin:0 0 6px}
+.fs-additional-card h3{margin-bottom:8px}
+.fs-additional-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 8px;margin:0 0 10px;padding:0;list-style:none}
+.fs-additional-list li{position:relative;padding-left:15px;color:#d4e0e5;font-size:10px;line-height:1.35}
+.fs-additional-list li:before{position:absolute;top:0;left:0;color:var(--gold2);content:"✓";font-size:11px;font-weight:900}
+.fs-additional-card .fs-area-action{margin-top:auto}
+.fs-strength-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:25px 0 52px;padding:15px;border:1px solid rgba(215,168,75,.27);border-radius:18px;background:linear-gradient(105deg,rgba(215,168,75,.09),rgba(0,198,215,.06))}
+.fs-strength-strip span{display:flex;align-items:center;justify-content:center;gap:8px;padding:6px;border-right:1px solid rgba(215,168,75,.35);color:#e4edf1;font-size:11px;font-weight:700;text-align:center}
+.fs-strength-strip span:last-child{border:0}
+.fs-strength-strip b{color:var(--gold2);font-size:18px}
+.fs-detail-intro{margin-bottom:22px}
+.fs-detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}
+.fs-detail-card{scroll-margin-top:105px;padding:20px 20px 18px}
+.fs-detail-card:before{height:4px}
+.fs-detail-heading{display:flex;align-items:center;gap:10px;margin:1px 0 14px}
+.fs-detail-thumb{display:block;flex:0 0 54px;width:54px;height:60px;overflow:hidden;border:1px solid rgba(244,207,115,.42);border-radius:11px;background-image:url("financial-service-tiles.png");background-repeat:no-repeat;background-size:400% 200%;box-shadow:0 6px 15px rgba(0,0,0,.27)}
+.fs-detail-number{display:grid;flex:0 0 40px;width:40px;height:40px;place-items:center;border:1px solid rgba(255,202,71,.58);border-radius:13px;background:rgba(215,168,75,.12);color:var(--gold2);font-size:13px;font-weight:900}
+.fs-detail-kicker{margin:0 0 3px;color:var(--teal);font-size:9px;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+.fs-detail-heading h2{margin:0;color:#f0f5f7;font:700 19px/1.18 Manrope,sans-serif}
+.fs-detail-card .kp-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.fs-detail-card .kp-list li{padding:8px 9px 8px 24px!important;font-size:11px!important}
+.fs-detail-card .kp-list li:before{top:7px;left:8px;color:#ffda77;content:"✓";font-size:12px}
+.fs-detail-card-featured{border-color:rgba(244,207,115,.78);background:linear-gradient(145deg,rgba(215,168,75,.13),rgba(13,29,42,.86),rgba(7,16,24,.88))}
+.fs-related-link{display:inline-flex;margin-top:15px}
+.fs-back-link{display:inline-flex;margin-top:13px;color:var(--teal);font-size:11px;font-weight:800}
+.fs-contact-panel{margin-top:34px}
+.fs-contact-actions{display:flex;flex-wrap:wrap;gap:10px}
+@media(max-width:980px){.fs-area-grid,.fs-additional-grid{grid-template-columns:1fr}.fs-strength-strip{grid-template-columns:repeat(3,minmax(0,1fr))}.fs-strength-strip span:nth-child(3){border:0}.fs-strength-strip span:nth-child(n+4){border-top:1px solid rgba(215,168,75,.25)}}
+@media(max-width:680px){.fs-area-card{grid-template-columns:94px minmax(0,1fr);column-gap:12px;min-height:180px;padding:13px}.fs-area-image{width:94px;height:132px}.fs-area-card h3{font-size:14px}.fs-area-card p{font-size:11px}.fs-area-action{font-size:10px}.fs-additional-card{grid-template-columns:100px minmax(0,1fr);min-height:240px}.fs-additional-card>.fs-area-image{width:100px;min-height:208px}.fs-additional-list{grid-template-columns:1fr}.fs-area-featured-label{font-size:7px;right:8px}.fs-area-card-featured .fs-area-top{margin-top:17px}.fs-section-title{gap:8px}.fs-section-index{padding:5px 8px;font-size:9px}.fs-section-title h2{font-size:21px}.fs-strength-strip{grid-template-columns:1fr 1fr;margin-bottom:42px}.fs-strength-strip span,.fs-strength-strip span:nth-child(3){border-right:1px solid rgba(215,168,75,.35);border-top:0}.fs-strength-strip span:nth-child(2n){border-right:0}.fs-strength-strip span:last-child{grid-column:1/-1;border-top:1px solid rgba(215,168,75,.25)}.fs-detail-grid{grid-template-columns:1fr}.fs-detail-card .kp-list{grid-template-columns:1fr}.fs-detail-heading{gap:8px}.fs-detail-thumb{flex-basis:44px;width:44px;height:50px}.fs-detail-number{flex-basis:34px;width:34px;height:34px}.fs-detail-heading h2{font-size:16px}.fs-contact-actions{width:100%}.fs-contact-actions .btn{flex:1}}
+@keyframes fs-background-drift{0%{transform:scale(1) translate3d(0,0,0);filter:saturate(.96)}100%{transform:scale(1.025) translate3d(0,-7px,0);filter:saturate(1.08)}}
+@media(prefers-reduced-motion:reduce){.financial-services-page:before{animation:none}.fs-area-card{transition:none}.fs-area-card:hover{transform:none}}
