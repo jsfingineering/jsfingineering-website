@@ -1,0 +1,54 @@
+.business-services-page{
+  --gold:#c9943b;--gold2:#f3cf78;--teal:#55c5d8;--blue:#2770a8;
+  --text:#f5f7f8;--muted:#b5c1c8;background-color:#101522;
+}
+.business-services-page:before{
+  background-image:linear-gradient(rgba(10,17,27,.58),rgba(10,17,27,.72)),linear-gradient(rgba(222,231,237,.038) 1px,transparent 1px),linear-gradient(90deg,rgba(222,231,237,.038) 1px,transparent 1px),url("business-services-background.png"),linear-gradient(145deg,#111b29,#182334 54%,#101522);
+  background-position:center top,center top,center top,center top,center top;background-repeat:no-repeat,repeat,repeat,no-repeat,no-repeat;background-size:cover,76px 76px,76px 76px,cover,cover;
+  animation:biz-background-drift 36s ease-in-out infinite alternate;
+}
+.biz-preview-hero{border-bottom:1px solid rgba(233,198,128,.38);background-image:radial-gradient(circle at 81% 14%,rgba(50,139,195,.2),transparent 29%),radial-gradient(circle at 11% 73%,rgba(235,191,103,.14),transparent 31%),linear-gradient(145deg,rgba(12,20,31,.69),rgba(26,34,47,.76))}
+.biz-preview-hero h1{max-width:900px;text-shadow:0 5px 25px rgba(0,0,0,.5)}
+.biz-title-accent{background:linear-gradient(110deg,#fff2cf 0%,#d8ad61 26%,#fff2cf 52%,#aabed0 77%,#fff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.biz-preview-hero .kicker,.business-services-page .fs-detail-kicker{color:#f0c875}
+.biz-preview-hero .kp-hero-meta span{border-color:rgba(237,204,139,.38);background:rgba(9,17,29,.7)}
+.biz-preview-hero .kp-artwork-link{border-color:rgba(237,204,139,.67);color:#ffe2a3}
+.biz-preview-hero .kp-artwork-link:hover{background:#e0b85e;color:#151b25}
+.biz-download-link{box-shadow:0 0 23px rgba(231,187,99,.12)}
+.business-services-page .fs-section-index{border-color:rgba(237,204,139,.59);background:rgba(191,137,43,.14);color:#ffe5ac}
+.business-services-page .fs-section-title h2{color:#f3f6f8}
+.business-services-page .fs-section-rule{background:linear-gradient(90deg,rgba(237,204,139,.74),rgba(85,197,216,.34),transparent)}
+.biz-area-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.biz-area-card{grid-template-columns:1fr;grid-template-rows:116px auto auto 1fr auto;min-height:357px;padding:12px;border-color:rgba(224,204,169,.2);background:linear-gradient(150deg,rgba(30,39,54,.94),rgba(11,19,31,.95));box-shadow:0 15px 38px rgba(0,0,0,.28),inset 0 1px rgba(255,255,255,.055)}
+.biz-area-card:before{height:3px;background:linear-gradient(90deg,#f4d58d,#e6ae3d,#5baec8)}
+.biz-area-card:hover{transform:translateY(-4px);border-color:rgba(244,207,115,.8);background:linear-gradient(150deg,rgba(47,53,64,.97),rgba(13,21,32,.97));box-shadow:0 18px 42px rgba(0,0,0,.34),0 0 21px rgba(226,176,78,.08)}
+.biz-area-card .fs-area-image{grid-column:1;grid-row:1;width:100%;height:116px;align-self:auto;margin:0;border-color:rgba(235,206,149,.48);border-radius:12px;background-image:url("business-management-overview.png");background-size:1400% 1200%}
+.business-services-page .biz-art-01{background-position:1% 27.1%}.business-services-page .biz-art-02{background-position:27.6% 27.1%}.business-services-page .biz-art-03{background-position:54.3% 27.1%}.business-services-page .biz-art-04{background-position:80.6% 27.1%}
+.business-services-page .biz-art-05{background-position:1% 47.5%}.business-services-page .biz-art-06{background-position:27.6% 47.5%}.business-services-page .biz-art-07{background-position:54.3% 47.5%}.business-services-page .biz-art-08{background-position:80.6% 47.5%}
+.business-services-page .biz-art-09{background-position:1% 71.3%}.business-services-page .biz-art-10{background-position:27.5% 71.3%}.business-services-page .biz-art-11{background-position:54.1% 71.3%}.business-services-page .biz-art-12{background-position:80.6% 71.3%}
+.biz-area-card .fs-area-top{grid-column:1;grid-row:2;margin:10px 0 6px}
+.biz-area-card .fs-area-number{border-color:rgba(238,204,132,.62);background:linear-gradient(130deg,rgba(205,155,62,.26),rgba(52,137,171,.12));color:#ffe5a7}
+.biz-area-card .fs-area-icon{width:35px;height:35px;border-color:rgba(232,188,91,.36);background:rgba(205,155,62,.08);color:#f3d58f;font-size:18px}
+.biz-area-card h3{grid-column:1;grid-row:3;min-height:42px;margin:0 0 8px;color:#f5f7f8;font-size:14px;line-height:1.25}
+.business-services-page .biz-card-list{grid-column:1;grid-row:4;display:grid;align-content:start;gap:5px;margin:0!important;padding:0!important;list-style:none!important}
+.business-services-page .biz-card-list li{position:relative;margin:0!important;padding:5px 6px 5px 19px!important;border:1px solid rgba(231,212,177,.11)!important;border-radius:8px;background:rgba(245,237,221,.035)!important;color:#d8dfe3!important;font-size:10px!important;line-height:1.35!important}
+.business-services-page .biz-card-list li:before{position:absolute;top:5px;left:7px;color:#f0c875;content:"✓";font-size:10px;font-weight:900}
+.biz-area-card .fs-area-action{grid-column:1;grid-row:5;margin-top:10px;padding-top:8px;border-color:rgba(232,208,165,.14);color:#f4d58d}
+.biz-additional-grid{margin-top:2px}.biz-additional-grid .biz-area-card{min-height:346px}
+.biz-strength-strip{border-color:rgba(231,196,123,.24);background:linear-gradient(105deg,rgba(199,145,55,.09),rgba(45,118,151,.07))}
+.biz-strength-strip span{border-color:rgba(231,196,123,.28);color:#e5eaed}.biz-strength-strip b{color:#f1cc7a}
+.biz-detail-grid{gap:15px}.biz-detail-grid .fs-detail-card{border-color:rgba(226,203,163,.17);background:linear-gradient(145deg,rgba(31,40,55,.85),rgba(10,18,30,.92))}
+.biz-detail-grid .fs-detail-card:before{background:linear-gradient(90deg,#f0d28e,#d7a748,#55b8cf)}
+.biz-detail-grid .fs-detail-thumb{background-image:url("business-management-overview.png");background-size:1400% 1200%;border-color:rgba(231,204,149,.43)}
+.biz-detail-grid .fs-detail-number{border-color:rgba(234,195,112,.46);background:rgba(194,142,47,.12);color:#f7d891}
+.business-services-page .fs-detail-card .kp-list li{border-color:rgba(231,212,177,.12)!important;background:rgba(245,237,221,.035)!important;color:#d8e0e4!important}
+.business-services-page .fs-detail-card .kp-list li:before{color:#f0c875}
+.biz-detail-grid .fs-related-link{border-color:rgba(226,188,99,.48);color:#f5dfa8}.biz-detail-grid .fs-related-link.primary{background:linear-gradient(130deg,#c99337,#edd185);color:#171b22}
+.biz-responsibility{border-color:rgba(228,197,130,.21);background:linear-gradient(135deg,rgba(71,54,31,.4),rgba(9,17,28,.8))}.biz-responsibility .responsibility-kicker{color:#eec775}
+.biz-contact-panel{border-color:rgba(229,196,121,.24);background:linear-gradient(110deg,rgba(195,145,58,.09),rgba(45,125,155,.07))}.biz-contact-panel .kicker{color:#efd080}
+@media(max-width:1180px){.biz-area-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){.biz-area-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.biz-area-card{min-height:340px}}
+@media(max-width:680px){.biz-area-grid{grid-template-columns:1fr}.biz-area-card{grid-template-rows:120px auto auto 1fr auto;min-height:0}.biz-area-card .fs-area-image{height:120px}.biz-area-card h3{min-height:0;font-size:15px}.business-services-page .biz-card-list li{font-size:11px!important}.biz-strength-strip{grid-template-columns:1fr 1fr}.biz-strength-strip span{border-right:1px solid rgba(231,196,123,.28)}.biz-strength-strip span:nth-child(2n){border-right:0}.biz-strength-strip span:last-child{grid-column:1/-1;border-top:1px solid rgba(231,196,123,.2)}}
+@keyframes biz-background-drift{0%{transform:scale(1) translate3d(0,0,0);filter:saturate(.85)}100%{transform:scale(1.024) translate3d(0,-7px,0);filter:saturate(1.07)}}
+@media(prefers-reduced-motion:reduce){.business-services-page:before{animation:none}.biz-area-card{transition:none}.biz-area-card:hover{transform:none}}
+
