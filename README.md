@@ -24,5 +24,5 @@ The contact form posts submissions and optional attachments to FormSubmit for de
 - Added a dedicated `pages/our-journey.html` page under the Corporate Profile area.
 - Added a highlighted, featured Our Journey tile to the Corporate Profile dashboard on all four corporate profile pages.
 - Updated the main navigation to provide an Our Journey shortcut.
-- Presented Journeyscape – Tour & Travel as a distinctive sub-brand of JS FINGINEERING™ using a gold-accented sub-brand ribbon on its page and a smaller sub-brand label on its homepage service tile.
-- Retained the Journeyscape tagline: “Explore More. Experience Better.”
+- Presented Journey | Scape – Tour & Travel as a distinctive sub-brand of JS FINGINEERING™ using a gold-accented sub-brand ribbon on its page and a smaller sub-brand label on its homepage service tile.
+- Retained the Journey | Scape tagline: “Explore More. Experience Better.”

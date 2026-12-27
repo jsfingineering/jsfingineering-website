@@ -36,7 +36,7 @@ if(enquiryForm){
   ['pages/multidisciplinary.html','Multidisciplinary Services'],
   ['pages/ai-implementation.html','Artificial Intelligence Implementation'],
   ['pages/skills-training.html','Skills-Growth & Training'],
-  ['pages/journeyscape.html','Journeyscape'],
+  ['pages/journeyscape.html','Journey | Scape'],
   ['pages/interior-turnkey.html','Interior Design & Turnkey Works'],
   ['pages/valuation.html','Valuation'],
   ['pages/tev.html','TEV & Project Evaluation'],
