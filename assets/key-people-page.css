@@ -54,7 +54,7 @@
   .kp-hero{padding:128px 0 54px;background-position:57% 36%}
   .kp-hero p{font-size:15px}
   .kp-profile-head{align-items:flex-start;gap:14px;padding:20px 16px 16px}
-  .kp-photo{flex-basis:112px;width:112px;height:142px;border-radius:16px;background-size:560% auto}
+  .kp-photo{flex-basis:112px;width:112px;height:142px;border-radius:16px;background-size:100% auto}
   .kp-photo-shibasish{background-position:2.6% 65%}
   .kp-photo-juhi{background-position:62.6% 65%}
   .kp-profile-body{padding:17px 16px 20px}
